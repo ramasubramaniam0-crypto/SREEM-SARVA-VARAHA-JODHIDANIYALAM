@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ஸ்ரீம் சர்வ வராஹ ஜோதிட நிலையம் | Sreem Sarva Varaha Jothida Nilayam</title>
+<meta name="description" content="ஜாதகம் பலன், திருமண பொருத்தம், எண்ணியல், கிரஹ தோஷ நிவர்த்தி, ரத்தின மற்றும் வாஸ்து ஆலோசனை, பரிகாரம் & பூஜை வழிகாட்டல். Jathagam, marriage matching, numerology, gemstone and vastu consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maroon:#5a0f1f; --maroon-2:#3d0914; --gold:#e0b04a; --gold-2:#f6dc8e; --gold-3:#b8862b;
+  --navy:#0a0d2c; --navy-2:#131847; --cream:#fff6e0; --text:#f4ead2; --muted:#cdbf9f;
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Noto Sans Tamil','Poppins',sans-serif;background:var(--navy);color:var(--text);line-height:1.7;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1150px,92%);margin:auto}
+h1,h2,h3{font-family:'Noto Serif Tamil','Cormorant Garamond',serif;line-height:1.25}
+.gold-text{background:linear-gradient(180deg,var(--gold-2),var(--gold) 55%,var(--gold-3));-webkit-background-clip:text;background-clip:text;color:transparent}
+section{padding:90px 0;position:relative}
+.sec-head{text-align:center;margin-bottom:46px}
+.sec-head .tag{display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.sec-head h2{font-size:clamp(1.7rem,4vw,2.5rem)}
+.sec-head p{color:var(--muted);max-width:620px;margin:12px auto 0}
+.divider{width:120px;height:2px;margin:16px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent);position:relative}
+.divider::after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);background:var(--navy);padding:0 8px;color:var(--gold);font-size:.8rem}
+
+/* stars */
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+main,header,footer{position:relative;z-index:1}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(10,13,44,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(224,176,74,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand .om{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:1.3rem;color:var(--maroon-2);background:radial-gradient(circle at 30% 30%,var(--gold-2),var(--gold-3));box-shadow:0 0 14px rgba(224,176,74,.5)}
+.brand span{font-family:'Noto Serif Tamil',serif;font-weight:700;font-size:1rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav ul{display:flex;gap:22px;list-style:none}
+nav a{font-size:.92rem;font-weight:500;color:var(--cream);padding:6px 2px;border-bottom:2px solid transparent;transition:.25s}
+nav a:hover{color:var(--gold);border-color:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.lang{display:flex;border:1px solid var(--gold-3);border-radius:30px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--cream);padding:6px 12px;font:600 .8rem 'Poppins',sans-serif;cursor:pointer}
+.lang button.active{background:var(--gold);color:var(--maroon-2)}
+.menu-btn{display:none;background:none;border:1px solid var(--gold-3);color:var(--gold);width:40px;height:40px;border-radius:10px;font-size:1.3rem;cursor:pointer}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:40px;font-weight:600;font-size:1rem;border:0;cursor:pointer;transition:.3s;font-family:inherit}
+.btn-gold{background:linear-gradient(180deg,var(--gold-2),var(--gold) 60%,var(--gold-3));color:var(--maroon-2);box-shadow:0 6px 22px rgba(224,176,74,.35)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(224,176,74,.5)}
+.btn-line{background:transparent;color:var(--gold);border:1.5px solid var(--gold)}
+.btn-line:hover{background:rgba(224,176,74,.12);transform:translateY(-3px)}
+
+/* hero */
+.hero{padding:70px 0 90px;min-height:calc(100vh - 62px);display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero small{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:.82rem}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.8rem);margin:12px 0 6px}
+.hero h2.sub{font-size:clamp(1.3rem,3vw,1.9rem);font-weight:600;color:var(--cream);margin-bottom:18px}
+.hero p{color:var(--muted);max-width:520px;margin-bottom:28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+.wheel-box{position:relative;width:min(480px,86vw);aspect-ratio:1;margin:auto}
+.wheel{position:absolute;inset:0;border-radius:50%;border:2px solid var(--gold-3);background:radial-gradient(circle,rgba(90,15,31,.55),rgba(19,24,71,.65) 70%);box-shadow:0 0 60px rgba(224,176,74,.28),inset 0 0 50px rgba(224,176,74,.12);animation:spin 80s linear infinite}
+.wheel::before{content:"";position:absolute;inset:16%;border-radius:50%;border:1px dashed rgba(224,176,74,.55)}
+.wheel::after{content:"";position:absolute;inset:34%;border-radius:50%;border:1px solid rgba(224,176,74,.4)}
+.wheel i{position:absolute;left:50%;top:50%;width:0;height:0;font-style:normal}
+.wheel i b{position:absolute;left:-18px;top:-18px;width:36px;height:36px;display:grid;place-items:center;font-size:1.65rem;color:var(--gold-2);font-weight:400;text-shadow:0 0 10px rgba(224,176,74,.7)}
+.wheel-core{position:absolute;inset:36%;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 35% 30%,var(--maroon),var(--maroon-2));border:2px solid var(--gold);box-shadow:0 0 40px rgba(224,176,74,.45)}
+.wheel-core span{font-size:clamp(2rem,7vw,3.6rem);line-height:1}
+.wheel-core em{display:block;font-style:normal;font-size:.7rem;color:var(--gold-2);margin-top:6px;letter-spacing:.08em}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+/* services */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:22px}
+.card{position:relative;padding:30px 26px;border-radius:var(--radius);background:linear-gradient(160deg,rgba(90,15,31,.85),rgba(40,8,22,.9));border:1px solid rgba(224,176,74,.35);transition:.35s;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 100% 0,rgba(224,176,74,.18),transparent 55%);opacity:0;transition:.35s}
+.card:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 16px 36px rgba(0,0,0,.45)}
+.card:hover::before{opacity:1}
+.card .ico{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-size:1.7rem;margin-bottom:16px;background:linear-gradient(145deg,var(--gold-2),var(--gold-3));color:var(--maroon-2)}
+.card h3{font-size:1.2rem;color:var(--gold-2);margin-bottom:8px}
+.card h3 small{display:block;font-family:'Poppins',sans-serif;font-weight:500;font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+.card p{font-size:.93rem;color:var(--muted)}
+
+/* about */
+.about{background:linear-gradient(180deg,transparent,rgba(90,15,31,.3),transparent)}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
+.portrait{aspect-ratio:4/5;border-radius:200px 200px 22px 22px;border:2px solid var(--gold);background:linear-gradient(160deg,var(--maroon),var(--navy-2));display:grid;place-items:center;text-align:center;padding:24px;color:var(--muted);box-shadow:0 0 40px rgba(224,176,74,.2);overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait .ph{font-size:.9rem}
+.portrait .ph b{display:block;font-size:3.2rem;color:var(--gold);margin-bottom:8px;font-weight:400}
+.about h2{font-size:clamp(1.6rem,3.6vw,2.3rem);margin-bottom:14px}
+.about p{color:var(--muted);margin-bottom:14px}
+.ph-note{display:inline-block;background:rgba(224,176,74,.12);border:1px dashed var(--gold-3);color:var(--gold-2);padding:2px 10px;border-radius:8px;font-size:.88rem}
+.points{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.points li{padding-left:26px;position:relative;font-size:.93rem}
+.points li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+
+/* store */
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.item{background:rgba(19,24,71,.7);border:1px solid rgba(224,176,74,.3);border-radius:var(--radius);padding:26px 20px;text-align:center;transition:.3s}
+.item:hover{transform:translateY(-6px);border-color:var(--gold)}
+.item .big{font-size:2.6rem;margin-bottom:8px}
+.item h3{font-size:1.05rem;color:var(--gold-2);margin-bottom:6px}
+.item p{font-size:.88rem;color:var(--muted);margin-bottom:14px}
+.item .btn{padding:9px 20px;font-size:.88rem}
+.note{text-align:center;color:var(--muted);font-size:.88rem;margin-top:22px}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;counter-reset:s}
+.step{text-align:center;padding:10px 14px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:54px;height:54px;margin:0 auto 14px;border-radius:50%;border:2px solid var(--gold);color:var(--gold);font:700 1.3rem 'Poppins',sans-serif;background:rgba(90,15,31,.7)}
+.step h3{font-size:1.1rem;color:var(--gold-2);margin-bottom:6px}
+.step p{font-size:.92rem;color:var(--muted)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px}
+.info,.form{background:linear-gradient(160deg,rgba(90,15,31,.85),rgba(40,8,22,.92));border:1px solid rgba(224,176,74,.4);border-radius:var(--radius);padding:32px 28px}
+.info h3,.form h3{color:var(--gold-2);margin-bottom:16px;font-size:1.3rem}
+.row{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
+.row .i{width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(224,176,74,.15);color:var(--gold);font-size:1.15rem}
+.row b{display:block;font-size:.8rem;color:var(--muted);font-weight:500}
+.row span{color:var(--cream)}
+.row a:hover span{color:var(--gold)}
+.ph{color:var(--gold-2)}
+label{display:block;font-size:.85rem;color:var(--muted);margin:12px 0 5px}
+input,select,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(224,176,74,.4);background:rgba(10,13,44,.7);color:var(--cream);font:inherit;outline:none;transition:.25s}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(224,176,74,.18)}
+select option{background:var(--navy);color:var(--cream)}
+textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .btn{margin-top:20px;width:100%;justify-content:center}
+#formMsg{margin-top:14px;font-size:.9rem;min-height:1.2em;color:var(--gold-2)}
+
+/* booking */
+.hidden{display:none!important}
+.book-box{background:linear-gradient(160deg,rgba(90,15,31,.85),rgba(40,8,22,.92));border:1px solid rgba(224,176,74,.4);border-radius:var(--radius);padding:30px 26px}
+.seg{display:inline-flex;border:1px solid var(--gold-3);border-radius:30px;overflow:hidden;margin-bottom:8px}
+.seg button{background:none;border:0;color:var(--cream);padding:10px 22px;font-family:inherit;font-weight:600;font-size:.95rem;cursor:pointer}
+.seg button.on{background:var(--gold);color:var(--maroon-2)}
+.bh{color:var(--gold-2);font-size:1.1rem;margin:22px 0 10px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.opt{text-align:left;cursor:pointer;background:rgba(10,13,44,.6);border:1.5px solid rgba(224,176,74,.3);border-radius:14px;padding:14px 16px;color:var(--cream);font-family:inherit;font-size:.95rem;transition:.25s}
+.opt:hover{border-color:var(--gold)}
+.opt.on{border-color:var(--gold);background:rgba(224,176,74,.16);box-shadow:0 0 0 2px rgba(224,176,74,.25)}
+.opt b{display:block;margin-bottom:2px}
+.opt .fee{color:var(--gold-2);font-weight:600;font-size:.9rem}
+.radio-row{display:flex;gap:12px;flex-wrap:wrap}
+.radio-row label{display:flex;align-items:center;gap:8px;margin:0;padding:10px 16px;border:1.5px solid rgba(224,176,74,.3);border-radius:30px;cursor:pointer;color:var(--cream)}
+.radio-row input{width:auto}
+.pay{margin-top:24px;padding:22px;border-radius:16px;border:1.5px dashed var(--gold);background:rgba(10,13,44,.55)}
+.amt{font-family:'Poppins',sans-serif;font-size:2.1rem;font-weight:600}
+.gp{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0}
+.gp code{font-size:1.3rem;letter-spacing:.08em;color:var(--gold-2);background:rgba(224,176,74,.12);padding:6px 14px;border-radius:10px}
+.pay ol{margin:10px 0 4px 20px;color:var(--muted);font-size:.92rem}
+#bookMsg,#bMsg{margin-top:12px;color:var(--gold-2);font-size:.92rem;min-height:1.2em}
+#overlay{position:fixed;inset:0;z-index:100;background:rgba(5,6,20,.93);overflow:auto;padding:24px 12px}
+.sheet{background:#fffaf0;color:#2a1a10;max-width:640px;margin:auto;border-radius:16px;padding:26px 24px;border:3px double #b8862b;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet h3{font-family:'Noto Serif Tamil',serif;color:#5a0f1f;font-size:1.25rem}
+.sheet table{width:100%;border-collapse:collapse;margin:14px 0}
+.sheet td{padding:8px 4px;border-bottom:1px solid #e6d7b0;font-size:.95rem;vertical-align:top;word-break:break-word}
+.sheet td:first-child{color:#7a6a4a;width:42%}
+.sheet label{color:#7a6a4a}
+.sheet input{background:#fff;color:#2a1a10;border-color:#b8862b}
+.sheet .note2{background:#fff1cf;border:1px solid #e0b04a;border-radius:10px;padding:10px 12px;font-size:.9rem;margin:10px 0}
+.stamp{display:inline-block;border:2px solid #1b7a3a;color:#1b7a3a;padding:2px 14px;border-radius:8px;font-weight:700}
+.stamp.pend{border-color:#b8862b;color:#9a6a10}
+.sheet .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.sheet .btn{padding:11px 20px;font-size:.92rem}
+.sheet .btn-line{color:#5a0f1f;border-color:#5a0f1f}
+.sheet small{color:#7a6a4a}
+@media print{
+  body>*:not(#overlay){display:none!important}
+  #overlay{position:static!important;background:#fff!important;padding:0!important;overflow:visible!important}
+  .sheet{border:2px solid #b8862b;box-shadow:none}
+  .noprint{display:none!important}
+}
+
+/* footer */
+footer{padding:36px 0 90px;text-align:center;border-top:1px solid rgba(224,176,74,.25);background:rgba(61,9,20,.6)}
+footer .fn{font-family:'Noto Serif Tamil',serif;font-size:1.2rem;margin-bottom:6px}
+footer p{color:var(--muted);font-size:.85rem;max-width:720px;margin:6px auto}
+
+/* floating */
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;flex-direction:column;gap:10px}
+.fab a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:1.4rem;box-shadow:0 6px 18px rgba(0,0,0,.45);transition:.25s}
+.fab a:hover{transform:scale(1.1)}
+.fab .wa{background:#25d366;color:#fff}
+.fab .call{background:linear-gradient(180deg,var(--gold-2),var(--gold-3));color:var(--maroon-2)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.reveal.show{opacity:1;transform:none}
+
+/* language */
+[data-lang="en"] .ta,[data-lang="ta"] .en{display:none!important}
+/* letter-spacing breaks Tamil letter shaping */
+[data-lang="ta"] *{letter-spacing:0!important}
+
+@media(max-width:900px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .hero{text-align:center;padding-top:40px}
+  .hero p{margin-left:auto;margin-right:auto}
+  .hero .cta{justify-content:center}
+  .wheel-box{width:min(300px,78vw)}
+  .portrait{max-width:320px;margin:auto}
+  .menu-btn{display:block}
+  nav{position:absolute;top:100%;left:0;right:0;background:rgba(10,13,44,.97);max-height:0;overflow:hidden;transition:max-height .35s}
+  nav.open{max-height:360px;border-bottom:1px solid rgba(224,176,74,.3)}
+  nav ul{flex-direction:column;gap:0;padding:8px 4%}
+  nav li a{display:block;padding:12px 0;border-bottom:1px solid rgba(224,176,74,.12)}
+  .brand span{font-size:.88rem}
+}
+@media(max-width:520px){
+  section{padding:64px 0}
+  .two,.points{grid-template-columns:1fr}
+  .brand span{max-width:150px}
+  .info,.form{padding:24px 18px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body data-lang="ta">
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header>
+  <div class="wrap nav">
+    <a href="#home" class="brand" aria-label="Home">
+      <div class="om" id="logoMark" aria-hidden="true">ॐ</div>
+      <span class="gold-text"><span class="ta">ஸ்ரீம் சர்வ வராஹ ஜோதிட நிலையம்</span><span class="en">Sreem Sarva Varaha Jothida Nilayam</span></span>
+    </a>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#home"><span class="ta">முகப்பு</span><span class="en">Home</span></a></li>
+        <li><a href="#services"><span class="ta">சேவைகள்</span><span class="en">Services</span></a></li>
+        <li><a href="#about"><span class="ta">எங்களைப் பற்றி</span><span class="en">About</span></a></li>
+        <li><a href="#store"><span class="ta">ரத்தினம் & பூஜை</span><span class="en">Gems & Pooja</span></a></li>
+        <li><a href="#book"><span class="ta">முன்பதிவு</span><span class="en">Book & Pay</span></a></li>
+        <li><a href="#contact"><span class="ta">தொடர்புக்கு</span><span class="en">Contact</span></a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set="ta" class="active">தமிழ்</button>
+        <button type="button" data-set="en">EN</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <small><span class="ta">ஜோதிட ஆலோசனை மையம்</span><span class="en">Vedic Astrology Consultation</span></small>
+      <h1 class="gold-text"><span class="ta">ஸ்ரீம் சர்வ வராஹ<br>ஜோதிட நிலையம்</span><span class="en">Sreem Sarva Varaha<br>Jothida Nilayam</span></h1>
+      <h2 class="sub"><span class="ta">ஜாதகம் • திருமண பொருத்தம் • வாஸ்து • பரிகாரம்</span><span class="en">Jathagam • Marriage Matching • Vastu • Remedies</span></h2>
+      <p><span class="ta">வராஹ பெருமானின் அருளுடன், உங்கள் ஜாதகத்தின் அடிப்படையில் தெளிவான வழிகாட்டுதலும், வாழ்க்கைக்கு தேவையான நம்பிக்கையான ஆலோசனையும் வழங்குகிறோம்.</span><span class="en">With the blessings of Lord Varaha, we offer clear guidance based on your horoscope and thoughtful advice for the important decisions of life.</span></p>
+      <div class="cta">
+        <a href="#book" class="btn btn-gold">✦ <span class="ta">ஆலோசனை பதிவு செய்ய</span><span class="en">Book a Consultation</span></a>
+        <a href="#services" class="btn btn-line"><span class="ta">சேவைகளைப் பார்க்க</span><span class="en">View Services</span></a>
+      </div>
+    </div>
+    <div class="wheel-box float reveal" aria-hidden="true">
+      <div class="wheel" id="wheel"></div>
+      <div class="wheel-core"><div><span class="gold-text">ॐ</span><em>ஸ்ரீம்</em></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag"><span class="ta">எங்கள் சேவைகள்</span><span class="en">Our Services</span></span>
+      <h2 class="gold-text"><span class="ta">உங்களுக்கான ஜோதிட வழிகாட்டல்</span><span class="en">Astrological Guidance for You</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="cards">
+      <article class="card reveal"><div class="ico">☸</div>
+        <h3><span class="ta">ஜாதகம் பலன்</span><span class="en">Jathagam Palan</span><small class="ta">Horoscope Reading</small><small class="en">ஜாதகம் பலன்</small></h3>
+        <p><span class="ta">பிறந்த நேரம், இடம் அடிப்படையில் கிரக நிலைகள், தசா புக்தி மற்றும் வாழ்க்கைப் பலன்கள் பற்றிய விளக்கம்.</span><span class="en">An explanation of planetary positions, dasha-bhukti periods and life outcomes based on your birth time and place.</span></p></article>
+      <article class="card reveal"><div class="ico">💍</div>
+        <h3><span class="ta">திருமண பொருத்தம்</span><span class="en">Marriage Matching</span><small class="ta">Marriage Compatibility</small><small class="en">திருமண பொருத்தம்</small></h3>
+        <p><span class="ta">இரு ஜாதகங்களின் பொருத்தம், தோஷ சாமியம் மற்றும் திருமணத்திற்கு ஏற்ற காலம் பற்றிய ஆலோசனை.</span><span class="en">Compatibility of two horoscopes, dosha balance and guidance on suitable timing for marriage.</span></p></article>
+      <article class="card reveal"><div class="ico">🔢</div>
+        <h3><span class="ta">எண்ணியல்</span><span class="en">Numerology</span><small class="ta">Numerology</small><small class="en">எண்ணியல்</small></h3>
+        <p><span class="ta">பிறந்த தேதி மற்றும் பெயரின் எண்களின் அடிப்படையில் அதிர்ஷ்ட எண், பெயர் ஆலோசனை.</span><span class="en">Lucky numbers and name guidance based on the numbers of your birth date and name.</span></p></article>
+      <article class="card reveal"><div class="ico">🪐</div>
+        <h3><span class="ta">கிரஹ தோஷ நிவர்த்தி</span><span class="en">Graha Dosha Nivarthi</span><small class="ta">Planetary Dosha Remedies</small><small class="en">கிரஹ தோஷ நிவர்த்தி</small></h3>
+        <p><span class="ta">ஜாதகத்தில் உள்ள தோஷங்களை அறிந்து, அவற்றிற்கான எளிய நிவர்த்தி வழிகளை எடுத்துரைத்தல்.</span><span class="en">Identifying doshas in the horoscope and suggesting simple traditional remedies for them.</span></p></article>
+      <article class="card reveal"><div class="ico">💎</div>
+        <h3><span class="ta">ரத்தின ஆலோசனை</span><span class="en">Gemstone Consultation</span><small class="ta">Gemstone Guidance</small><small class="en">ரத்தின ஆலோசனை</small></h3>
+        <p><span class="ta">உங்கள் ஜாதகத்திற்கு ஏற்ற ரத்தினங்களைத் தேர்வு செய்வது மற்றும் அணியும் முறை பற்றிய வழிகாட்டல்.</span><span class="en">Guidance on choosing gemstones suited to your horoscope and how to wear them.</span></p></article>
+      <article class="card reveal"><div class="ico">🏠</div>
+        <h3><span class="ta">வாஸ்து ஆலோசனை</span><span class="en">Vastu Consultation</span><small class="ta">Vastu Guidance</small><small class="en">வாஸ்து ஆலோசனை</small></h3>
+        <p><span class="ta">வீடு, கடை, அலுவலகம் ஆகியவற்றின் அமைப்பு குறித்த வாஸ்து ஆலோசனை.</span><span class="en">Vastu advice on the layout of your home, shop or office.</span></p></article>
+      <article class="card reveal"><div class="ico">🪔</div>
+        <h3><span class="ta">பரிகாரம் & பூஜை வழிகாட்டல்</span><span class="en">Remedies & Pooja Guidance</span><small class="ta">Parikaram & Pooja</small><small class="en">பரிகாரம் & பூஜை</small></h3>
+        <p><span class="ta">உங்கள் ஜாதகத்திற்கு ஏற்ற பரிகார கோயில்கள், பூஜைகள் மற்றும் செய்முறை பற்றிய வழிகாட்டல்.</span><span class="en">Guidance on remedy temples, poojas and how to perform them, suited to your horoscope.</span></p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="portrait reveal" id="portrait">
+      <div class="ph"><b>ॐ</b><span class="ta">[ஜோதிடர் புகைப்படம்]</span><span class="en">[Astrologer's photo]</span></div>
+    </div>
+    <div class="reveal">
+      <span class="tag" style="color:var(--gold);letter-spacing:.18em;font-size:.82rem;text-transform:uppercase"><span class="ta">எங்களைப் பற்றி</span><span class="en">About Us</span></span>
+      <h2 class="gold-text"><span class="ta">வராஹ பெருமானின் அருளுடன் ஒரு ஜோதிட நிலையம்</span><span class="en">An Astrology Centre Rooted in Varaha's Grace</span></h2>
+      <p><span class="ta"><span class="ph-note">[ஜோதிடர் பெயர்]</span> தலைமையில் இயங்கும் ஸ்ரீம் சர்வ வராஹ ஜோதிட நிலையம், பாரம்பரிய ஜோதிட முறைகளையும் நவீன வசதிகளையும் இணைத்து ஆலோசனை வழங்குகிறது.</span><span class="en">Led by <span class="ph-note">[Astrologer's name]</span>, Sreem Sarva Varaha Jothida Nilayam combines traditional astrological methods with modern convenience.</span></p>
+      <p><span class="ta"><span class="ph-note">[அனுபவம் மற்றும் தகுதிகள் பற்றிய விவரங்களை இங்கே சேர்க்கவும்]</span></span><span class="en"><span class="ph-note">[Add your experience and qualifications here]</span></span></p>
+      <ul class="points">
+        <li><span class="ta">ஜாதக அடிப்படையிலான தெளிவான விளக்கம்</span><span class="en">Clear, horoscope-based explanations</span></li>
+        <li><span class="ta">எளிய, நடைமுறைக்கு ஏற்ற பரிகாரங்கள்</span><span class="en">Simple and practical remedies</span></li>
+        <li><span class="ta">தனிப்பட்ட மற்றும் ரகசிய ஆலோசனை</span><span class="en">Personal and confidential consultations</span></li>
+        <li><span class="ta">நேரிலும் ஆன்லைனிலும் ஆலோசனை</span><span class="en">In-person and online sessions</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- GEMS & POOJA -->
+<section id="store">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag"><span class="ta">ரத்தினம் & பூஜை</span><span class="en">Gems & Pooja</span></span>
+      <h2 class="gold-text"><span class="ta">ரத்தினங்கள் மற்றும் பூஜைப் பொருட்கள்</span><span class="en">Gemstones & Pooja Items</span></h2>
+      <p><span class="ta">உங்கள் ஜாதகத்திற்கு ஏற்றவற்றைப் பற்றி விசாரிக்க கீழே உள்ள பொத்தானை அழுத்தவும்.</span><span class="en">Tap the button on any item to enquire about what suits your horoscope.</span></p>
+      <div class="divider"></div>
+    </div>
+    <div class="items">
+      <div class="item reveal"><div class="big">💎</div><h3><span class="ta">நவரத்தினங்கள்</span><span class="en">Navaratna Gemstones</span></h3><p><span class="ta">ஜாதகத்திற்கேற்ற ரத்தினங்கள்</span><span class="en">Gems chosen for your chart</span></p><a class="btn btn-line enq" href="#contact" data-topic="Gemstones"><span class="ta">விசாரிக்க</span><span class="en">Enquire</span></a></div>
+      <div class="item reveal"><div class="big">📿</div><h3><span class="ta">ருத்ராட்சம் & மாலைகள்</span><span class="en">Rudraksha & Malas</span></h3><p><span class="ta">ஜெபத்திற்கான மாலைகள்</span><span class="en">Malas for japa and wear</span></p><a class="btn btn-line enq" href="#contact" data-topic="Rudraksha & Malas"><span class="ta">விசாரிக்க</span><span class="en">Enquire</span></a></div>
+      <div class="item reveal"><div class="big">🪔</div><h3><span class="ta">பூஜைப் பொருட்கள்</span><span class="en">Pooja Items</span></h3><p><span class="ta">பரிகார பூஜைகளுக்குத் தேவையானவை</span><span class="en">Essentials for remedy poojas</span></p><a class="btn btn-line enq" href="#contact" data-topic="Pooja Items"><span class="ta">விசாரிக்க</span><span class="en">Enquire</span></a></div>
+      <div class="item reveal"><div class="big">🔱</div><h3><span class="ta">யந்திரங்கள்</span><span class="en">Yantras</span></h3><p><span class="ta">வீடு மற்றும் தொழிலுக்கு</span><span class="en">For home and business</span></p><a class="btn btn-line enq" href="#contact" data-topic="Yantras"><span class="ta">விசாரிக்க</span><span class="en">Enquire</span></a></div>
+    </div>
+    <p class="note"><span class="ta">விலை விவரங்கள் விசாரணையின் போது தெரிவிக்கப்படும்.</span><span class="en">Prices are shared when you enquire.</span></p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag"><span class="ta">எப்படி செயல்படுகிறது</span><span class="en">How It Works</span></span>
+      <h2 class="gold-text"><span class="ta">ஆலோசனை பெறுவது எளிது</span><span class="en">Getting a Consultation Is Easy</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3><span class="ta">தொடர்பு கொள்ளுங்கள்</span><span class="en">Get in Touch</span></h3><p><span class="ta">அழைப்பு, வாட்ஸ்அப் அல்லது படிவம் மூலம் தொடர்பு கொள்ளுங்கள்.</span><span class="en">Call, WhatsApp or use the form below.</span></p></div>
+      <div class="step reveal"><h3><span class="ta">பிறந்த விவரங்கள்</span><span class="en">Share Birth Details</span></h3><p><span class="ta">பிறந்த தேதி, நேரம், இடம் ஆகியவற்றைத் தெரிவிக்கவும்.</span><span class="en">Give your birth date, time and place.</span></p></div>
+      <div class="step reveal"><h3><span class="ta">ஆலோசனை</span><span class="en">Consultation</span></h3><p><span class="ta">உங்கள் ஜாதகம் குறித்த தெளிவான விளக்கம் பெறுங்கள்.</span><span class="en">Receive a clear reading of your horoscope.</span></p></div>
+      <div class="step reveal"><h3><span class="ta">வழிகாட்டல்</span><span class="en">Guidance</span></h3><p><span class="ta">தேவையான பரிகாரங்கள் மற்றும் பூஜை வழிகள் பெறுங்கள்.</span><span class="en">Get remedies and pooja guidance as needed.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK & PAY -->
+<section id="book">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag"><span class="ta">முன்பதிவு & கட்டணம்</span><span class="en">Book & Pay</span></span>
+      <h2 class="gold-text"><span class="ta">ஆலோசனை / வகுப்பு முன்பதிவு</span><span class="en">Book a Consultation or Class</span></h2>
+      <p><span class="ta">சேவையைத் தேர்ந்தெடுத்து, GPay மூலம் கட்டணம் செலுத்தி முன்பதிவு செய்யுங்கள். பணம் சரிபார்க்கப்பட்ட பின் ரசீது வழங்கப்படும்.</span><span class="en">Choose a service, pay with GPay and submit your booking. A receipt is issued once your payment is verified.</span></p>
+      <div class="divider"></div>
+    </div>
+    <div class="book-box reveal">
+      <div class="seg" role="group">
+        <button type="button" id="tabA" class="on"><span class="ta">ஆலோசனை நேரம்</span><span class="en">Appointment</span></button>
+        <button type="button" id="tabC"><span class="ta">வகுப்பு</span><span class="en">Class</span></button>
+      </div>
+      <h3 class="bh">1. <span class="ta">சேவையைத் தேர்ந்தெடுங்கள்</span><span class="en">Choose a service</span></h3>
+      <div class="opts" id="opts"></div>
+
+      <form id="bookForm" novalidate>
+        <h3 class="bh">2. <span class="ta">உங்கள் விவரங்கள்</span><span class="en">Your details</span></h3>
+        <div class="radio-row" role="radiogroup">
+          <label><input type="radio" name="mode" value="inperson" checked> <span class="ta">நேரில்</span><span class="en">In-person</span></label>
+          <label><input type="radio" name="mode" value="online"> <span class="ta">ஆன்லைன்</span><span class="en">Online</span></label>
+        </div>
+        <div class="two">
+          <div><label for="bDate"><span class="ta">விருப்பமான தேதி</span><span class="en">Preferred date</span></label><input id="bDate" type="date"></div>
+          <div><label for="bTime"><span class="ta">விருப்பமான நேரம்</span><span class="en">Preferred time</span></label><input id="bTime" type="time"></div>
+        </div>
+        <div class="two">
+          <div><label for="bName"><span class="ta">உங்கள் பெயர்</span><span class="en">Your name</span></label><input id="bName" autocomplete="name"></div>
+          <div><label for="bPhone"><span class="ta">தொலைபேசி எண்</span><span class="en">Phone number</span></label><input id="bPhone" type="tel" autocomplete="tel" inputmode="numeric"></div>
+        </div>
+        <div id="birthWrap">
+          <div class="two">
+            <div><label for="bDob"><span class="ta">பிறந்த தேதி (விரும்பினால்)</span><span class="en">Birth date (optional)</span></label><input id="bDob" type="date"></div>
+            <div><label for="bTob"><span class="ta">பிறந்த நேரம் (விரும்பினால்)</span><span class="en">Birth time (optional)</span></label><input id="bTob" type="time"></div>
+          </div>
+          <label for="bPlace"><span class="ta">பிறந்த இடம் (விரும்பினால்)</span><span class="en">Birth place (optional)</span></label><input id="bPlace">
+        </div>
+        <label for="bNote"><span class="ta">குறிப்பு (விரும்பினால்)</span><span class="en">Note (optional)</span></label><textarea id="bNote" style="min-height:70px"></textarea>
+        <button class="btn btn-gold" type="submit" style="margin-top:18px">➜ <span class="ta">கட்டணம் செலுத்த தொடரவும்</span><span class="en">Continue to payment</span></button>
+        <div id="bMsg" role="status"></div>
+      </form>
+
+      <div class="pay hidden" id="payBox">
+        <h3 class="bh" style="margin-top:0">3. <span class="ta">கட்டணம்</span><span class="en">Payment</span></h3>
+        <div id="paySummary"></div>
+        <div id="payFee">
+          <div style="color:var(--muted)"><span class="ta">செலுத்த வேண்டிய தொகை</span><span class="en">Amount to pay</span></div>
+          <div class="amt gold-text" id="payAmt"></div>
+          <div style="color:var(--muted)"><span class="ta">இந்த GPay எண்ணுக்கு செலுத்தவும்:</span><span class="en">Pay with GPay to this number:</span></div>
+          <div class="gp"><code id="gpNum"></code><button class="btn btn-line" type="button" id="copyGp" style="padding:8px 18px;font-size:.9rem"><span class="ta">நகலெடு</span><span class="en">Copy</span></button></div>
+          <ol>
+            <li><span class="ta">GPay செயலியைத் திறந்து "Pay phone number" தேர்ந்தெடுக்கவும்.</span><span class="en">Open GPay and choose "Pay phone number".</span></li>
+            <li><span class="ta">மேலே உள்ள எண்ணுக்கு சரியான தொகையைச் செலுத்தவும்.</span><span class="en">Pay the exact amount to the number above.</span></li>
+            <li><span class="ta">GPay காட்டும் பரிவர்த்தனை (UPI Ref) எண்ணை கீழே உள்ளிடவும்.</span><span class="en">Enter the transaction (UPI Ref) number GPay shows, below.</span></li>
+          </ol>
+          <label for="bTxn"><span class="ta">GPay பரிவர்த்தனை எண்</span><span class="en">GPay transaction ID</span></label>
+          <input id="bTxn" maxlength="22" autocomplete="off">
+        </div>
+        <div id="payNoFee" class="hidden" style="color:var(--muted)"><span class="ta">வகுப்பு கட்டணம் வாட்ஸ்அப்பில் தெரிவிக்கப்படும். தொகை உறுதியான பின் GPay மூலம் செலுத்தலாம்.</span><span class="en">The class fee will be shared with you on WhatsApp. You can pay by GPay once the amount is confirmed.</span></div>
+        <button class="btn btn-gold" type="button" id="submitBook" style="margin-top:18px"></button>
+        <div id="bookMsg" role="status"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag"><span class="ta">தொடர்புக்கு</span><span class="en">Contact</span></span>
+      <h2 class="gold-text"><span class="ta">ஆலோசனைக்கு எங்களை அணுகுங்கள்</span><span class="en">Reach Out for a Consultation</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="info reveal">
+        <h3><span class="ta">தொடர்பு விவரங்கள்</span><span class="en">Contact Details</span></h3>
+        <div class="row"><div class="i">📞</div><div><b><span class="ta">தொலைபேசி</span><span class="en">Phone</span></b><a id="phoneLink" href="#contact"><span class="ph" id="phoneText">[Your phone number]</span></a></div></div>
+        <div class="row"><div class="i">💬</div><div><b>WhatsApp</b><a id="waLink" href="#contact"><span class="ph" id="waText">[Your WhatsApp number]</span></a></div></div>
+        <div class="row"><div class="i">📍</div><div><b><span class="ta">முகவரி</span><span class="en">Address</span></b><span class="ph" id="addrText">[Your address]</span></div></div>
+        <div class="row"><div class="i">🕘</div><div><b><span class="ta">நேரம்</span><span class="en">Timings</span></b><span class="ph" id="timeText">[Your consultation hours]</span></div></div>
+        <div class="row"><div class="i">▶</div><div><b>YouTube / Instagram / Facebook</b><span class="ph">[Your social links]</span></div></div>
+      </div>
+      <form class="form reveal" id="enqForm" novalidate>
+        <h3><span class="ta">ஆலோசனை விசாரணை</span><span class="en">Consultation Enquiry</span></h3>
+        <label for="fName"><span class="ta">உங்கள் பெயர்</span><span class="en">Your name</span></label>
+        <input id="fName" required autocomplete="name">
+        <label for="fPhone"><span class="ta">தொலைபேசி எண்</span><span class="en">Phone number</span></label>
+        <input id="fPhone" type="tel" required autocomplete="tel">
+        <label for="fService"><span class="ta">தேவையான சேவை</span><span class="en">Service needed</span></label>
+        <select id="fService">
+          <option value="Jathagam Palan">ஜாதகம் பலன் / Jathagam Palan</option>
+          <option value="Marriage Matching">திருமண பொருத்தம் / Marriage Matching</option>
+          <option value="Numerology">எண்ணியல் / Numerology</option>
+          <option value="Graha Dosha Nivarthi">கிரஹ தோஷ நிவர்த்தி / Graha Dosha Nivarthi</option>
+          <option value="Gemstone Consultation">ரத்தின ஆலோசனை / Gemstone Consultation</option>
+          <option value="Vastu Consultation">வாஸ்து ஆலோசனை / Vastu Consultation</option>
+          <option value="Remedies & Pooja Guidance">பரிகாரம் & பூஜை / Remedies & Pooja</option>
+          <option value="Gemstones">Gemstones</option>
+          <option value="Rudraksha & Malas">Rudraksha & Malas</option>
+          <option value="Pooja Items">Pooja Items</option>
+          <option value="Yantras">Yantras</option>
+        </select>
+        <div class="two">
+          <div><label for="fDob"><span class="ta">பிறந்த தேதி</span><span class="en">Birth date</span></label><input id="fDob" type="date"></div>
+          <div><label for="fTob"><span class="ta">பிறந்த நேரம்</span><span class="en">Birth time</span></label><input id="fTob" type="time"></div>
+        </div>
+        <label for="fPlace"><span class="ta">பிறந்த இடம்</span><span class="en">Birth place</span></label>
+        <input id="fPlace">
+        <label for="fMsg"><span class="ta">செய்தி (விரும்பினால்)</span><span class="en">Message (optional)</span></label>
+        <textarea id="fMsg"></textarea>
+        <button class="btn btn-gold" type="submit">💬 <span class="ta">வாட்ஸ்அப் மூலம் அனுப்ப</span><span class="en">Send via WhatsApp</span></button>
+        <div id="formMsg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fn gold-text"><span class="ta">ஸ்ரீம் சர்வ வராஹ ஜோதிட நிலையம்</span><span class="en">Sreem Sarva Varaha Jothida Nilayam</span></div>
+    <p><span class="ta">ஜோதிட ஆலோசனைகள் பாரம்பரிய நம்பிக்கை மற்றும் வழிகாட்டுதலின் அடிப்படையிலானவை. மருத்துவம், சட்டம், நிதி சார்ந்த முடிவுகளுக்கு உரிய நிபுணர்களை அணுகவும்.</span><span class="en">Astrology guidance is based on traditional belief and is offered as guidance only. For medical, legal or financial decisions, please consult the relevant professionals.</span></p>
+    <p>© <span id="yr"></span> <span class="ta">ஸ்ரீம் சர்வ வராஹ ஜோதிட நிலையம். அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</span><span class="en">Sreem Sarva Varaha Jothida Nilayam. All rights reserved.</span></p>
+  </div>
+</footer>
+
+<div id="overlay" class="hidden"><div class="sheet" id="sheet"></div></div>
+
+<div class="fab">
+  <a class="wa" id="fabWa" href="#contact" aria-label="WhatsApp">💬</a>
+  <a class="call" id="fabCall" href="#contact" aria-label="Call">📞</a>
+</div>
+
+<script>
+/* ===== EDIT-ONCE SETTINGS (Claude fills these in for you) =====
+   Leave blank until real details are available. Digits only for numbers, with country code, e.g. 919876543210 */
+const CONFIG = {
+  phone: "919840116548",
+  whatsapp: "919840116548",   // bookings are sent to this WhatsApp number
+  gpay: "9840116548",         // GPay number shown on the payment screen
+  address: "",
+  timings: "",
+  logo: "logo.png"  // logo image placed next to this file
+};
+
+/* language */
+const body = document.body;
+function setLang(l){
+  body.setAttribute('data-lang', l);
+  document.documentElement.lang = l;
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('active', b.dataset.set===l));
+  try{localStorage.setItem('lang', l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.set)));
+try{const s=localStorage.getItem('lang'); if(s) setLang(s)}catch(e){}
+
+/* mobile menu */
+const nav=document.getElementById('nav'), mb=document.getElementById('menuBtn');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}));
+
+/* zodiac ring */
+const wheel=document.getElementById('wheel');
+const signs=['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'];
+signs.forEach((g,i)=>{
+  const el=document.createElement('i');
+  const r=44; // percent of radius
+  el.style.transform=`rotate(${i*30}deg) translateY(-${wheel.clientWidth?wheel.clientWidth*0.41:190}px)`;
+  el.innerHTML=`<b style="transform:rotate(${-i*30}deg)">${g}\uFE0E</b>`;
+  el.dataset.i=i; wheel.appendChild(el);
+});
+function layoutRing(){
+  const R=wheel.clientWidth*0.41;
+  wheel.querySelectorAll('i').forEach(el=>{el.style.transform=`rotate(${el.dataset.i*30}deg) translateY(-${R}px)`});
+}
+window.addEventListener('resize',layoutRing); layoutRing();
+
+/* contact details */
+function applyContact(){
+  if(CONFIG.phone){
+    document.getElementById('phoneLink').href='tel:+'+CONFIG.phone;
+    const t=document.getElementById('phoneText'); t.textContent='+'+CONFIG.phone; t.classList.remove('ph');
+    document.getElementById('fabCall').href='tel:+'+CONFIG.phone;
+  }
+  if(CONFIG.whatsapp){
+    const u='https://wa.me/'+CONFIG.whatsapp;
+    document.getElementById('waLink').href=u; document.getElementById('waLink').target='_blank'; document.getElementById('waLink').rel='noopener';
+    const t=document.getElementById('waText'); t.textContent='+'+CONFIG.whatsapp; t.classList.remove('ph');
+    const f=document.getElementById('fabWa'); f.href=u; f.target='_blank'; f.rel='noopener';
+  }
+  if(CONFIG.address){const e=document.getElementById('addrText');e.textContent=CONFIG.address;e.classList.remove('ph')}
+  if(CONFIG.timings){const e=document.getElementById('timeText');e.textContent=CONFIG.timings;e.classList.remove('ph')}
+}
+applyContact();
+
+/* logo: use image if it exists, otherwise keep the Om emblem */
+(function(){
+  const img=new Image();
+  img.onload=()=>{
+    const m=document.getElementById('logoMark');
+    m.innerHTML='';m.style.background='none';m.style.boxShadow='none';
+    img.alt='';img.style.cssText='width:100%;height:100%;object-fit:contain;border-radius:8px';
+    m.style.width='56px';m.style.height='42px';m.appendChild(img);
+  };
+  img.src=CONFIG.logo;
+})();
+
+/* enquiry buttons preselect topic */
+document.querySelectorAll('.enq').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('fService').value=b.dataset.topic;
+}));
+
+/* form -> WhatsApp */
+document.getElementById('enqForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const msgBox=document.getElementById('formMsg');
+  const ta=body.getAttribute('data-lang')==='ta';
+  const name=fName.value.trim(), ph=fPhone.value.trim();
+  if(!name||!ph){msgBox.textContent=ta?'பெயர் மற்றும் தொலைபேசி எண்ணை உள்ளிடவும்.':'Please enter your name and phone number.';return}
+  if(!CONFIG.whatsapp){msgBox.textContent=ta?'வாட்ஸ்அப் எண் இன்னும் சேர்க்கப்படவில்லை. தற்போது அனுப்ப இயலாது.':'The WhatsApp number has not been added yet, so the enquiry cannot be sent for now.';return}
+  const lines=[
+    'Namaskaram, I would like a consultation.',
+    'Name: '+name,'Phone: '+ph,'Service: '+fService.value,
+    fDob.value?'Birth date: '+fDob.value:'',fTob.value?'Birth time: '+fTob.value:'',
+    fPlace.value.trim()?'Birth place: '+fPlace.value.trim():'',
+    fMsg.value.trim()?'Message: '+fMsg.value.trim():''
+  ].filter(Boolean).join('\n');
+  window.open('https://wa.me/'+CONFIG.whatsapp+'?text='+encodeURIComponent(lines),'_blank','noopener');
+  msgBox.textContent=ta?'வாட்ஸ்அப் திறக்கப்படுகிறது…':'Opening WhatsApp…';
+});
+
+/* ===== BOOKING, GPAY PAYMENT & RECEIPT ===== */
+const SERVICES=[
+  {ta:'பாரம்பரிய ஜோதிடம்',en:'Traditional Astrology',fee:500},
+  {ta:'ஜாமக்கோள் பிரசன்னம்',en:'Jamakkol Prasannam',fee:1500},
+  {ta:'பரிகாரங்கள்',en:'Remedies (Parikaram)',fee:500},
+  {ta:'இடம் விற்க',en:'Selling Property / Land',fee:1000},
+  {ta:'கணவன் மனைவி சேர',en:'Husband–Wife Reunion',fee:1000},
+  {ta:'சோழி பிரசன்னம்',en:'Cowrie (Cholzhi) Prasannam',fee:2000},
+  {ta:'தாம்புள பிரசன்னம்',en:'Thamboola Prasannam',fee:2000}
+];
+const CLASSES=[
+  {ta:'ஜோதிட வகுப்பு',en:'Astrology Class',fee:null},
+  {ta:'எண்ணியல் வகுப்பு',en:'Numerology Class',fee:null},
+  {ta:'வாஸ்து வகுப்பு',en:'Vastu Class',fee:null},
+  {ta:'பூஜை / பரிகார வகுப்பு',en:'Pooja & Remedies Class',fee:null}
+];
+const $=id=>document.getElementById(id);
+const T=(a,b)=>'<span class="ta">'+a+'</span><span class="en">'+b+'</span>';
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rs=n=>'₹'+Number(n).toLocaleString('en-IN');
+const pick=(a,b)=>body.getAttribute('data-lang')==='ta'?a:b;
+const baseUrl=()=>location.href.split('#')[0];
+const localISO=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const fmtDate=iso=>iso?new Date(iso+'T00:00:00').toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'}):'';
+const enc=o=>{const u=new TextEncoder().encode(JSON.stringify(o));let s='';u.forEach(c=>s+=String.fromCharCode(c));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
+const dec=s=>{s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return JSON.parse(new TextDecoder().decode(u))};
+const S={type:'a',sel:0,draft:null,confirming:null};
+const list=()=>S.type==='a'?SERVICES:CLASSES;
+
+$('bDate').min=localISO(new Date());
+$('gpNum').textContent=CONFIG.gpay;
+
+function renderOpts(){
+  const box=$('opts');box.innerHTML='';
+  list().forEach((s,i)=>{
+    const b=document.createElement('button');b.type='button';b.className='opt'+(i===S.sel?' on':'');
+    b.innerHTML='<b>'+T(s.ta,s.en)+'</b><span class="fee">'+(s.fee!=null?rs(s.fee):T('கட்டணம் வாட்ஸ்அப்பில் தெரிவிக்கப்படும்','Fee shared on WhatsApp'))+'</span>';
+    b.addEventListener('click',()=>{S.sel=i;renderOpts();$('payBox').classList.add('hidden')});
+    box.appendChild(b);
+  });
+  $('birthWrap').classList.toggle('hidden',S.type!=='a');
+}
+[['tabA','a'],['tabC','c']].forEach(([id,t])=>$(id).addEventListener('click',()=>{
+  S.type=t;S.sel=0;$('tabA').classList.toggle('on',t==='a');$('tabC').classList.toggle('on',t==='c');
+  renderOpts();$('payBox').classList.add('hidden');
+}));
+renderOpts();
+
+$('bookForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=$('bName').value.trim(),ph=$('bPhone').value.replace(/\D/g,'');
+  if(!name||ph.length<10||!$('bDate').value||!$('bTime').value){
+    $('bMsg').textContent=pick('பெயர், 10 இலக்க தொலைபேசி எண், தேதி மற்றும் நேரத்தை உள்ளிடவும்.','Please enter your name, a 10-digit phone number, date and time.');return;
+  }
+  $('bMsg').textContent='';
+  S.draft={m:document.querySelector('input[name=mode]:checked').value,d:$('bDate').value,h:$('bTime').value,n:name,p:ph.slice(-10),
+    dob:S.type==='a'?$('bDob').value:'',tob:S.type==='a'?$('bTob').value:'',pl:S.type==='a'?$('bPlace').value.trim().slice(0,60):'',o:$('bNote').value.trim().slice(0,200)};
+  const s=list()[S.sel],has=s.fee!=null;
+  $('paySummary').innerHTML='<p style="margin-bottom:10px"><b>'+T(s.ta,s.en)+'</b> — '+esc(fmtDate(S.draft.d))+', '+esc(S.draft.h)+' ('+(S.draft.m==='online'?T('ஆன்லைன்','Online'):T('நேரில்','In-person'))+')</p>';
+  $('payFee').classList.toggle('hidden',!has);
+  $('payNoFee').classList.toggle('hidden',has);
+  if(has)$('payAmt').textContent=rs(s.fee);
+  $('submitBook').innerHTML=has?T('நான் பணம் செலுத்திவிட்டேன் – முன்பதிவை சமர்ப்பி','I have paid – Submit booking'):T('வகுப்பு கோரிக்கையை அனுப்ப','Send class request');
+  $('bookMsg').textContent='';
+  $('payBox').classList.remove('hidden');
+  $('payBox').scrollIntoView({behavior:'smooth',block:'center'});
+});
+$('copyGp').addEventListener('click',()=>{
+  const b=$('copyGp');
+  if(navigator.clipboard)navigator.clipboard.writeText(CONFIG.gpay).then(()=>{b.innerHTML=T('நகலெடுக்கப்பட்டது ✔','Copied ✔')}).catch(()=>{});
+});
+$('submitBook').addEventListener('click',()=>{
+  const s=list()[S.sel],fee=s.fee,txn=$('bTxn').value.trim();
+  if(fee!=null&&!/^[A-Za-z0-9]{8,22}$/.test(txn)){$('bookMsg').textContent=pick('சரியான GPay பரிவர்த்தனை எண்ணை உள்ளிடவும்.','Please enter a valid GPay transaction ID.');return}
+  const d=S.draft,now=new Date();
+  const id='SSV-'+localISO(now).replace(/-/g,'').slice(2)+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
+  showSlip({id,t:S.type,s:S.sel,m:d.m,d:d.d,h:d.h,n:d.n,p:d.p,a:fee,x:txn,c:Date.now(),dob:d.dob,tob:d.tob,pl:d.pl,o:d.o});
+});
+
+/* overlay sheets */
+const ov=$('overlay');
+function openSheet(html){$('sheet').innerHTML=html;ov.classList.remove('hidden');ov.scrollTop=0}
+function closeOv(){ov.classList.add('hidden');history.replaceState(null,'',location.pathname+location.search)}
+const head=t=>'<div style="text-align:center"><div style="font-size:1.3rem;font-weight:800;color:#5a0f1f;font-family:\'Noto Serif Tamil\',serif">'+T('ஸ்ரீம் சர்வ வராஹ ஜோதிட நிலையம்','Sreem Sarva Varaha Jothida Nilayam')+'</div><div style="color:#7a6a4a;font-size:.85rem">+91 '+esc(CONFIG.gpay)+'</div><h3 style="margin-top:10px">'+t+'</h3></div>';
+const table=r=>'<table>'+r.map(x=>'<tr><td>'+x[0]+'</td><td>'+x[1]+'</td></tr>').join('')+'</table>';
+const svc=b=>(b.t==='a'?SERVICES:CLASSES)[b.s];
+function rows(b){
+  const s=svc(b);
+  const r=[
+    [T('முன்பதிவு எண்','Booking ID'),esc(b.id)],
+    [T('பெயர்','Name'),esc(b.n)],
+    [T('தொலைபேசி','Phone'),esc(b.p)],
+    [b.t==='a'?T('சேவை','Service'):T('வகுப்பு','Class'),T(s.ta,s.en)],
+    [T('முறை','Mode'),b.m==='online'?T('ஆன்லைன்','Online'):T('நேரில்','In-person')],
+    [T('தேதி & நேரம்','Date & time'),esc(fmtDate(b.d))+', '+esc(b.h)]
+  ];
+  if(b.dob||b.pl)r.push([T('பிறந்த விவரம்','Birth details'),esc([fmtDate(b.dob),b.tob,b.pl].filter(Boolean).join(' · '))]);
+  if(b.o)r.push([T('குறிப்பு','Note'),esc(b.o)]);
+  return r;
+}
+function showSlip(b){
+  const s=svc(b),link=baseUrl()+'#confirm='+enc(b);
+  const text=['Namaskaram 🙏','New '+(b.t==='a'?'appointment':'class')+' booking','Booking ID: '+b.id,'Name: '+b.n,'Phone: '+b.p,
+    (b.t==='a'?'Service: ':'Class: ')+s.en+' / '+s.ta,'Mode: '+(b.m==='online'?'Online':'In-person'),'Date & time: '+b.d+' '+b.h,
+    'Amount: '+(b.a!=null?'Rs '+b.a:'to be confirmed'),'GPay transaction ID: '+(b.x||'-'),'','Verify payment & issue receipt:',link].join('\n');
+  const wa='https://wa.me/'+CONFIG.whatsapp+'?text='+encodeURIComponent(text);
+  const extra=[[T('தொகை','Amount'),b.a!=null?'<b>'+rs(b.a)+'</b>':T('உறுதிப்படுத்தப்படும்','To be confirmed')]];
+  if(b.a!=null)extra.push([T('GPay பரிவர்த்தனை எண்','GPay transaction ID'),esc(b.x)]);
+  openSheet(head(T('முன்பதிவு பெறப்பட்டது','Booking Received'))+
+    '<div style="text-align:center;margin:8px 0"><span class="stamp pend">'+T('பணம் சரிபார்ப்பில் உள்ளது','PAYMENT PENDING VERIFICATION')+'</span></div>'+
+    table(rows(b).concat(extra))+
+    '<div class="note2 noprint"><b>'+T('முக்கியம்:','Important:')+'</b> '+T('கீழே உள்ள "வாட்ஸ்அப்பில் அனுப்பு" பொத்தானை அழுத்துங்கள். அப்போதுதான் உங்கள் முன்பதிவு எங்களுக்குச் சென்றடையும். பணம் சரிபார்க்கப்பட்டதும் ரசீது வாட்ஸ்அப்பில் அனுப்பப்படும்.','Tap "Send on WhatsApp" below. This is how your booking reaches us. Once your payment is verified, your receipt will be sent to you on WhatsApp.')+'</div>'+
+    '<div class="btns noprint"><a class="btn btn-gold" href="'+wa+'" target="_blank" rel="noopener">💬 '+T('வாட்ஸ்அப்பில் அனுப்பு','Send on WhatsApp')+'</a><button class="btn btn-line" data-act="print">🖨 '+T('சேமி / அச்சிடு','Save / Print')+'</button><button class="btn btn-line" data-act="close">'+T('மூடு','Close')+'</button></div>'+
+    '<small>'+T('இது ரசீது அல்ல; பணம் சரிபார்க்கப்பட்ட பின் ரசீது வழங்கப்படும்.','This is not a receipt. A receipt is issued after payment is verified.')+'</small>');
+}
+function showConfirm(b){
+  S.confirming=b;
+  openSheet(head(T('உரிமையாளர்: பணம் சரிபார்ப்பு','Owner: Verify Payment'))+
+    table(rows(b).concat([[T('GPay பரிவர்த்தனை எண்','GPay transaction ID'),esc(b.x||'-')]]))+
+    '<div class="note2">'+T('உங்கள் GPay செயலியைத் திறந்து, இந்தத் தொகை இந்த பரிவர்த்தனை எண்ணுடன் வந்துள்ளதா என சரிபார்க்கவும். வந்திருந்தால் மட்டும் உறுதிப்படுத்தவும்.','Open your GPay app and check that this amount arrived with this transaction ID. Confirm only if it did.')+'</div>'+
+    '<label for="cAmt">'+T('பெற்ற தொகை (₹)','Amount received (₹)')+'</label><input id="cAmt" type="number" min="1" value="'+(b.a||'')+'">'+
+    '<div id="cMsg" style="color:#a02020;font-size:.9rem;min-height:1.2em;margin-top:8px"></div>'+
+    '<div class="btns"><button class="btn btn-gold" data-act="confirm">✔ '+T('பணம் பெறப்பட்டது – ரசீது உருவாக்கு','Payment received – Make receipt')+'</button><button class="btn btn-line" data-act="close">'+T('மூடு','Close')+'</button></div>');
+}
+function showReceipt(R,owner){
+  const link=baseUrl()+'#receipt='+enc(R),s=svc(R);
+  const wtxt='Namaskaram '+R.n+' 🙏\nYour payment of Rs '+R.a+' for '+s.en+' is received. Receipt No: '+R.r+'\nView / download your receipt:\n'+link;
+  const wa='https://wa.me/91'+R.p+'?text='+encodeURIComponent(wtxt);
+  const r=[[T('ரசீது எண்','Receipt No'),'<b>'+esc(R.r)+'</b>'],[T('தேதி','Date'),esc(fmtDate(localISO(new Date(R.k))))]].concat(rows(R)).concat([
+    [T('செலுத்திய தொகை','Amount paid'),'<b>'+rs(R.a)+'</b>'],
+    [T('செலுத்திய முறை','Paid via'),'GPay → '+esc(CONFIG.gpay)],
+    [T('பரிவர்த்தனை எண்','Transaction ID'),esc(R.x||'-')],
+    [T('நிலை','Status'),'<span class="stamp">PAID ✔</span>']]);
+  openSheet(head(T('கட்டண ரசீது','Payment Receipt'))+table(r)+
+    '<p style="text-align:center;margin-top:6px">'+T('நன்றி! உங்கள் வருகைக்காக காத்திருக்கிறோம். 🙏','Thank you! We look forward to serving you. 🙏')+'</p>'+
+    '<small>'+T('இந்த ரசீது GPay பணம் சரிபார்க்கப்பட்ட பின் வழங்கப்பட்டது.','This receipt is issued after the GPay payment was verified.')+'</small>'+
+    '<div class="btns noprint"><button class="btn btn-gold" data-act="print">🖨 '+T('PDF ஆக சேமி / அச்சிடு','Save as PDF / Print')+'</button>'+
+    (owner?'<a class="btn btn-line" href="'+wa+'" target="_blank" rel="noopener">💬 '+T('வாடிக்கையாளருக்கு அனுப்பு','Send to customer')+'</a><button class="btn btn-line" data-act="copy" data-v="'+esc(link)+'">'+T('இணைப்பை நகலெடு','Copy link')+'</button>':'')+
+    '<button class="btn btn-line" data-act="close">'+T('மூடு','Close')+'</button></div>');
+}
+ov.addEventListener('click',e=>{
+  const a=e.target.closest('[data-act]');if(!a)return;
+  const act=a.dataset.act;
+  if(act==='close')closeOv();
+  else if(act==='print')window.print();
+  else if(act==='copy'){if(navigator.clipboard)navigator.clipboard.writeText(a.dataset.v).then(()=>{a.innerHTML=T('நகலெடுக்கப்பட்டது ✔','Copied ✔')}).catch(()=>{})}
+  else if(act==='confirm'){
+    const amt=Number($('cAmt').value);
+    if(!(amt>0)){$('cMsg').textContent=pick('சரியான தொகையை உள்ளிடவும்.','Please enter the amount received.');return}
+    const b=S.confirming;
+    showReceipt(Object.assign({},b,{a:amt,r:'RCPT-'+b.id.slice(4),k:Date.now()}),true);
+  }
+});
+function route(){
+  const h=location.hash;
+  try{
+    if(h.indexOf('#confirm=')===0)showConfirm(dec(h.slice(9)));
+    else if(h.indexOf('#receipt=')===0)showReceipt(dec(h.slice(9)),false);
+  }catch(err){openSheet(head(T('தவறான இணைப்பு','Invalid link'))+'<div class="btns"><button class="btn btn-line" data-act="close">'+T('மூடு','Close')+'</button></div>')}
+}
+addEventListener('hashchange',route);route();
+
+/* reveal on scroll */
+const io=new IntersectionObserver((en)=>en.forEach(x=>{if(x.isIntersecting){x.target.classList.add('show');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* star field */
+(function(){
+  const c=document.getElementById('stars'),x=c.getContext('2d');let w,h,s=[];
+  function init(){w=c.width=innerWidth;h=c.height=innerHeight;s=Array.from({length:Math.round(w*h/9000)},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.3+.2,p:Math.random()*6.28,v:Math.random()*.02+.005}))}
+  function draw(){x.clearRect(0,0,w,h);for(const t of s){t.p+=t.v;x.globalAlpha=.35+.65*Math.abs(Math.sin(t.p));x.fillStyle='#f6dc8e';x.beginPath();x.arc(t.x,t.y,t.r,0,6.28);x.fill()}requestAnimationFrame(draw)}
+  addEventListener('resize',init);init();
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)draw();else{draw=null;x.fillStyle='#f6dc8e';s.forEach(t=>{x.globalAlpha=.6;x.beginPath();x.arc(t.x,t.y,t.r,0,6.28);x.fill()})}
+})();
+</script>
+</body>
+</html>
